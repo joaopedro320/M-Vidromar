@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- [QH4 SLOT 1] GTM HEAD: cole aqui o mesmo snippet do index.html -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mensagem enviada | Vidromar</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#04234D">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .fim{min-height:100vh;display:grid;place-items:center;padding:48px var(--pad);position:relative;overflow:hidden}
+  .fim::before{content:"";position:absolute;right:-6%;top:-10%;width:48%;height:120%;background:linear-gradient(160deg,var(--vidro-2),rgba(218,233,252,0));clip-path:polygon(30% 0,100% 0,70% 100%,0 100%)}
+  .fim .caixa{position:relative;max-width:620px}
+  .fim img{width:88px;height:88px;border-radius:50%;margin-bottom:28px}
+  .fim h1{font-size:clamp(2rem,1.4rem + 2.4vw,3rem);margin-bottom:18px}
+  .fim p{color:var(--suave);margin-bottom:14px;font-size:1.08rem}
+  .fim .acoes{margin-top:30px}
+</style>
+<script>
+  /* [QH4 SLOT 8] Conversão: página de obrigado.
+     O main.js já envia generate_lead no envio do formulário. Aqui vai um evento próprio da página,
+     útil para conversão por URL no Google Ads/Meta. */
+  window.dataLayer = window.dataLayer || [];
+  (function(){
+    var veioDoForm = false;
+    try { veioDoForm = sessionStorage.getItem('vidromar_lead') === '1'; sessionStorage.removeItem('vidromar_lead'); } catch (e) {}
+    window.dataLayer.push({ event: 'pagina_obrigado', lp: 'lp-vidromar', origem: new URLSearchParams(location.search).get('origem') || 'direto', veio_do_form: veioDoForm });
+  })();
+</script>
+</head>
+<body>
+<!-- [QH4 SLOT 5] GTM NOSCRIPT -->
+<main class="fim">
+  <div class="caixa">
+    <img src="assets/img/logo-vidromar.png" width="104" height="104" alt="Vidromar">
+    <p class="kicker">Mensagem pronta</p>
+    <h1>Agora é só apertar enviar no WhatsApp</h1>
+    <p>Abrimos o WhatsApp com o seu pedido já escrito. Se ele não abriu, use o botão abaixo.</p>
+    <p>A Raylane responde no horário de atendimento e combina com você a medição na obra.</p>
+    <div class="acoes">
+      <a class="btn btn--wpp" href="https://wa.me/5599984707269?text=Ol%C3%A1.%20Acabei%20de%20preencher%20o%20formul%C3%A1rio%20do%20site." target="_blank" rel="noopener" data-wa="obrigado">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Z"/></svg>
+        Abrir o WhatsApp
+      </a>
+      <a class="link" href="index.html">Voltar para o site</a>
+    </div>
+  </div>
+</main>
+<script src="assets/js/tracking.js" defer></script>
+<script src="https://app-validacao-lp-sapp-validacao-lp.vercel.app/api/t" data-lp="lp-vidromar" defer></script>
+</body>
+</html>
